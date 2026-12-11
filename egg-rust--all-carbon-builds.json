@@ -199,7 +199,7 @@
             "default_value": "carbon",
             "user_viewable": true,
             "user_editable": true,
-            "rules": "required|in:vanilla,Vanilla,VANILLA,oxide,Oxide,OXIDE,oxide-staging,Oxide-staging,Oxide-Staging,OXIDE-STAGING,carbon,Carbon,CARBON,carbon-minimal,Carbon-minimal,Carbon-Minimal,CARBON-MINIMAL,carbon-edge,Carbon-edge,Carbon-Edge,CARBON-EDGE,carbon-edge-minimal,Carbon-edge-minimal,Carbon-Edge-Minimal,CARBON-EDGE-MINIMAL,carbon-staging,Carbon-staging,Carbon-Staging,CARBON-STAGING,carbon-staging-minimal,Carbon-staging-minimal,Carbon-Staging-Minimal,CARBON-STAGING-MINIMAL,carbon-aux1,Carbon-aux1,Carbon-Aux1,CARBON-AUX1,carbon-aux1-minimal,Carbon-aux1-minimal,Carbon-Aux1-Minimal,CARBON-AUX1-MINIMAL,carbon-aux2,Carbon-aux2,Carbon-Aux2,CARBON-AUX2,carbon-aux2-minimal,Carbon-aux2-minimal,Carbon-Aux2-Minimal,CARBON-AUX2-MINIMAL",
+            "rules": "required|in:vanilla,carbon,oxide,oxide-staging,carbon-minimal,carbon-edge,carbon-edge-minimal,carbon-staging,carbon-staging-minimal,carbon-aux1,carbon-aux1-minimal,carbon-aux2,carbon-aux2-minimal",
             "field_type": "text"
         },
         {
